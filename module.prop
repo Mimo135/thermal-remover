@@ -1,0 +1,7 @@
+id=pixel_thermal_unlock
+name=thermal remover 
+version=v1 (3023)
+versionCode=3023
+author=Mimo 
+description=Aggressively bumps thermal throttling thresholds for maximum sustained performance.
+banner=banner.png
